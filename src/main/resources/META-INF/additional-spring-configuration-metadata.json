@@ -1,0 +1,22 @@
+{"properties": [
+  {
+    "name": "serve.part",
+    "type": "java.lang.String",
+    "description": "A description for 'serve.part'"
+  },
+  {
+    "name": "spring.datasources.password",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasources.password'"
+  },
+  {
+    "name": "spring.datasources.username",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasources.username'"
+  },
+  {
+    "name": "spring.datasources.url",
+    "type": "java.lang.String",
+    "description": "A description for 'spring.datasources.url'"
+  }
+]}
